@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.24;
 
-import "./interfaces/IRebaseToken.sol";
+import {IRebaseToken} from "src/interfaces/IRebaseToken.sol";
 
 contract Vault {
     IRebaseToken public immutable i_rebaseToken;
